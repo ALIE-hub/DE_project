@@ -1,0 +1,10 @@
+{
+	"name": "LS_PostgresSQL",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://DEProjectPostgresSQL.vault.azure.net/"
+		}
+	}
+}
