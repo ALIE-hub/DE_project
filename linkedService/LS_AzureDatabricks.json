@@ -1,0 +1,19 @@
+{
+	"name": "LS_AzureDatabricks",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405617604516504.4.azuredatabricks.net",
+			"accessToken": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_PostgresSQL",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "DE-ADB-Access-token"
+			},
+			"existingClusterId": "1215-083021-szlctk7f"
+		}
+	}
+}
