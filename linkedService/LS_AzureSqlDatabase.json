@@ -1,0 +1,23 @@
+{
+	"name": "LS_AzureSqlDatabase",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "deproject-dbserver.database.windows.net",
+			"database": "sql-db-deproject",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "Chaithanya",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_PostgresSQL",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "DE-AZURE-SQL-PASSWORD"
+			}
+		}
+	}
+}
